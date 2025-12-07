@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-07T20:09:34 PKT" name="Surefire suite" finished-at="2025-12-07T20:09:56 PKT" duration-ms="22053">
+    <groups>
+    </groups>
+    <test started-at="2025-12-07T20:09:34 PKT" name="Surefire test" finished-at="2025-12-07T20:09:56 PKT" duration-ms="22053">
+      <class name="EcommerceTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:34 PKT" name="setup" finished-at="2025-12-07T20:09:41 PKT" duration-ms="6958" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test10_LogoutTest()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:41 PKT" name="test10_LogoutTest" finished-at="2025-12-07T20:09:41 PKT" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test10_LogoutTest -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:41 PKT" name="closeBrowser" finished-at="2025-12-07T20:09:41 PKT" duration-ms="127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:41 PKT" name="setup" finished-at="2025-12-07T20:09:43 PKT" duration-ms="1515" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test1_HomePageOpen()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:43 PKT" name="test1_HomePageOpen" finished-at="2025-12-07T20:09:43 PKT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test1_HomePageOpen -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:43 PKT" name="closeBrowser" finished-at="2025-12-07T20:09:43 PKT" duration-ms="149" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:43 PKT" name="setup" finished-at="2025-12-07T20:09:44 PKT" duration-ms="1248" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test2_LoginPageOpen()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:44 PKT" name="test2_LoginPageOpen" finished-at="2025-12-07T20:09:45 PKT" duration-ms="294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test2_LoginPageOpen -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:45 PKT" name="closeBrowser" finished-at="2025-12-07T20:09:45 PKT" duration-ms="127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:45 PKT" name="setup" finished-at="2025-12-07T20:09:46 PKT" duration-ms="1318" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test3_RegisterPageOpen()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:46 PKT" name="test3_RegisterPageOpen" finished-at="2025-12-07T20:09:46 PKT" duration-ms="251" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test3_RegisterPageOpen -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:46 PKT" name="closeBrowser" finished-at="2025-12-07T20:09:46 PKT" duration-ms="138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:46 PKT" name="setup" finished-at="2025-12-07T20:09:48 PKT" duration-ms="1300" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test4_ProductPageOpen()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:48 PKT" name="test4_ProductPageOpen" finished-at="2025-12-07T20:09:48 PKT" duration-ms="238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test4_ProductPageOpen -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:48 PKT" name="closeBrowser" finished-at="2025-12-07T20:09:48 PKT" duration-ms="119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:48 PKT" name="setup" finished-at="2025-12-07T20:09:49 PKT" duration-ms="1282" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test5_CartPageOpen()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:49 PKT" name="test5_CartPageOpen" finished-at="2025-12-07T20:09:50 PKT" duration-ms="237" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test5_CartPageOpen -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:50 PKT" name="closeBrowser" finished-at="2025-12-07T20:09:50 PKT" duration-ms="143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:50 PKT" name="setup" finished-at="2025-12-07T20:09:51 PKT" duration-ms="1328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test6_CheckoutPageOpen()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:51 PKT" name="test6_CheckoutPageOpen" finished-at="2025-12-07T20:09:51 PKT" duration-ms="210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test6_CheckoutPageOpen -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:51 PKT" name="closeBrowser" finished-at="2025-12-07T20:09:51 PKT" duration-ms="120" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:51 PKT" name="setup" finished-at="2025-12-07T20:09:53 PKT" duration-ms="1265" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test7_InvalidLogin()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:53 PKT" name="test7_InvalidLogin" finished-at="2025-12-07T20:09:53 PKT" duration-ms="219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test7_InvalidLogin -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:53 PKT" name="closeBrowser" finished-at="2025-12-07T20:09:53 PKT" duration-ms="132" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:53 PKT" name="setup" finished-at="2025-12-07T20:09:54 PKT" duration-ms="1274" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test8_SearchPageOpen()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:54 PKT" name="test8_SearchPageOpen" finished-at="2025-12-07T20:09:55 PKT" duration-ms="208" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test8_SearchPageOpen -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:55 PKT" name="closeBrowser" finished-at="2025-12-07T20:09:55 PKT" duration-ms="129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:55 PKT" name="setup" finished-at="2025-12-07T20:09:56 PKT" duration-ms="1250" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test9_ProfilePageOpen()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:56 PKT" name="test9_ProfilePageOpen" finished-at="2025-12-07T20:09:56 PKT" duration-ms="266" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test9_ProfilePageOpen -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:EcommerceTests@124c278f]" started-at="2025-12-07T20:09:56 PKT" name="closeBrowser" finished-at="2025-12-07T20:09:56 PKT" duration-ms="137" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- EcommerceTests -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
